@@ -2,17 +2,19 @@
 
 1. Select a different domain then you used in your lab and enumerate as much information as you can using publicly available information on the domain's IP addresses and other sub domains.  Do not use the champlain.edu domain.
 
- 
-
-2. Use theharvester on Kali to perform a google search for your domain
+Use theharvester on Kali to perform a google search for your domain
 
 Report:
 
 Record the command line you used
 Record a list or screenshot of hostnames and IP address discovered
-3. Use dnsrecon on Kali to perform passive queries of the domain you selected (no brute force).
+Use dnsrecon on Kali to perform passive queries of the domain you selected (no brute force).
 
 Report:
+
+    # theHarvester -d warrenlib.org -1 400 -b google.com
+
+This command will search the domain for email accounts - it will work for the first 400 google results
 
 Are you able to perform a "zone transfer" of your organization - record what method you tried and the result
 Record an IP address of a mail server at your organization.
