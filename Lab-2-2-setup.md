@@ -75,6 +75,7 @@ Try and run a more comprehensive port scan against the IP's you uncovered (NOTE:
 
 Heartbleed detection is one of the available SSL scripts. It will detect the presence of the well known Heartbleed vulnerability in SSL services. Specify alternative ports to test SSL on mail and other protocols
 
+![image](https://user-images.githubusercontent.com/45649109/107714182-c9b86380-6c9a-11eb-954b-130105afc3aa.png)
 
 
 
