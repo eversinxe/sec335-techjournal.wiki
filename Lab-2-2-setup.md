@@ -62,6 +62,19 @@ Results:
 This scans all the ports (-p) 
 The 1- means it scans all ports greater than 1. 
 
+![image](https://user-images.githubusercontent.com/45649109/107711418-9d4e1880-6c95-11eb-802f-402105ff407d.png)
+
+The above screenshot shows the scan in execution and what ports where found.
+
+
+### Post: Run nmap using the -p and -sV switches to see if you can identify the service running on those ports (should find 2 or 3). Post your findings. 
+
+Try and run a more comprehensive port scan against the IP's you uncovered (NOTE: In the interest of speeding up scans, there are no listening ports higher than 10,000 on the systems)  
+
+    # nmap -sV -p 1- 192.168.4.240/28
+
+Heartbleed detection is one of the available SSL scripts. It will detect the presence of the well known Heartbleed vulnerability in SSL services. Specify alternative ports to test SSL on mail and other protocols
+
 
 
 
