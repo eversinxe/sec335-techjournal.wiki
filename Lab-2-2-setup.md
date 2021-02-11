@@ -33,6 +33,25 @@ Create a text file called "nmap.txt" and define all the IP addresses or hostname
     # localhost
     # champlain.edu
     # 192.168.4.240/28
+![image](https://user-images.githubusercontent.com/45649109/107705618-01b8aa00-6c8d-11eb-9fb3-37f576df2e17.png)
+
+
+### 3. Run a TCP SYN Scan against that target list that only tests for TCP port 80.  
+
+    # nmap 192.168.4.240/28 80
+
+This command scans for ports specifically that are open on port 80. 
+
+
+### 4. Try running a OS detection scan against a few (2 or 3)  servers. (Remember: review class notes/slides to get the parameter switches to limit the OS scan as it will speed up the scan)
+
+    # nmap -T4 -A 192.168.4.240/28
+
+The -A tells nmap to perform OS checking and version checking. The -T4 is for the speed template, these templates are what tells nmap how quickly to perform the scan. The speed template ranges from 0 for slow and stealthy to 5 for fast and obvious.
+
+Results:
+
+
 
 
 
