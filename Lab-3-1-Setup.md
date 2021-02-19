@@ -39,5 +39,5 @@ This script sends the server software that has randomized fields in each of the 
     $ sudo nmap --script discovery 192.168.183.128
 
 This script aims to discover more about the network. The script does this by querying public registries, SNMP-enabled devices, and directory services. It shows the MAC address of all the interfaces the server is connected to. 
-
+![image](https://user-images.githubusercontent.com/45649109/108440705-a1dc7900-7221-11eb-86c9-ee4fe0f100d3.png)
 
