@@ -29,3 +29,9 @@ Nmap scripts used:
 
 This scripts deals with authentication credentials on the target system.
 The script shows which ports are open as well as what the default account is, as seen below in the screenshot.
+![image](https://user-images.githubusercontent.com/45649109/108437666-c897b100-721b-11eb-9f56-10839153326f.png)
+
+    $ sudo nmap --script fuzzer 192.168.183.128
+
+This script sends the server software that has randomized fields in each of the packets sent. This script can be useful in finding undiscovered bugs within the software.
+
