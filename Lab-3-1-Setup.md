@@ -1,0 +1,31 @@
+# Lab 3-1: NMAP Script Engine - Vulnerability Scanning- Class Activity
+
+This is an independent activity/lab
+
+The vulnerability scanning labs will require the use of 2 target servers and the Kali  VM, all in host-only mode.
+
+- Target 1: user: sec335admin  pass: sec335test
+
+- Target 2: user:root   pass: sec335test
+
+ 
+1. BEFORE launching these VMs ... Set up the three VM's to run - Using Host-Only Networking (VMNET1)
+
+On Target 2- from command line run
+
+    $ startx  
+
+Then use the menus to start additional services
+
+2. Review the NSE Script options at https://nmap.org/book/nse-usage.html (Links to an external site.)
+Take a look at "Categories" and how to run specific category commands
+Which categories do you think will be useful for the Vulnerability testing phase
+
+3. Run nmap against your two target servers using script category scans.  Make sure to run scans that are efficient and will complete in a reasonable time -  and accomplish the goals of the vulnerability scanning stage.
+
+Nmap scripts used:
+
+    $ sudo nmap --script auth 192.168.183.128
+
+This scripts deals with authentication credentials on the target system.
+The script shows which ports are open as well as what the default account is, as seen below in the screenshot.
