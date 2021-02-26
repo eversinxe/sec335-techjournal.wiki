@@ -62,3 +62,10 @@ Kali has multiple tools to script password guessing logins
 - -u specifies the target user (can use -U to specify a list of target users)
 - -P specifies a list of passwords to test for the user
 - -M specifies the module to use for testing
+
+![image](https://user-images.githubusercontent.com/45649109/109240212-16c12d00-77a5-11eb-9c35-b9bde1dd1fe8.png)
+
+**Ncrack**
+
+    $ ncrack <target>:<port> --user <user> -P password.list
+
