@@ -69,3 +69,5 @@ Kali has multiple tools to script password guessing logins
 
     $ ncrack <target>:<port> --user <user> -P password.list
 
+![image](https://user-images.githubusercontent.com/45649109/109240340-51c36080-77a5-11eb-80a5-5e857614137e.png)
+
