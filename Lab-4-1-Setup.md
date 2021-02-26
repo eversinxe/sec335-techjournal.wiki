@@ -17,3 +17,48 @@ Password-guessing tools use wordlists/dictionaries to test combinations of usern
     - Only use 4-5 words (more than 5 will cause issues)
     - Create a separate wordlist for each faculty member
     - Capitalization matters - it should match what is on the webpage
+
+Command I used:
+
+    $ cewl -m 5 -w wordlist.txt -d 0 -v http://192.168.4.243/bios/
+
+- Prune the list so it is just the words you need (Paden, Eastman, etc)
+
+
+###II. Wordlist Mangling
+
+rsmangler: Included in Kali - it is a tool that takes wordlists and "mangles" them: leet speak, add numbers, years, mix case, special characters...
+
+- Read the man page for rsmangler: Note that switches disable certain "mangles"
+- Select the 4-5 most unique words for each of the faculty (so, create 4 lists total)
+- Run rsmangler on each list - in the interest of time
+    - password sizes will range from 9-12 characters (use min/max)
+- Ideally, you should have a list under 1,500 entries
+    - The linux "wc" command (aka word count) can show you how many lines are in a file
+    - e.g. wc -l MangledList.txt will show you the number of lines
+
+Command Used: 
+
+    $ rsmangler -m 9 -x 12 -f wordlist.txt -o mangled.txt
+
+### III. Password Guessing
+
+Target Server: 192.168.4.246
+
+Kali has multiple tools to script password guessing logins
+
+- Read the man pages of medusa, ncrack, and hydra
+- The usernames for our test case will be the official Champlain login format for faculty (note: different than students)
+- Start with one of the faculty member output lists from rsmangler to try and guess passwords on the target server.
+- Document the commands you run and results.
+- Repeat to get at least 3 out of 4 (all 4 is a bonus)!
+- Login with credentials to http://192.168.4.246
+
+**Medusa**
+
+    $ medusa -h <target> -u <user> -P password.list -M http
+
+- -h specifies the target host
+- -u specifies the target user (can use -U to specify a list of target users)
+- -P specifies a list of passwords to test for the user
+- -M specifies the module to use for testing
